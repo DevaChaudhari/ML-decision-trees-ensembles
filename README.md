@@ -2,6 +2,12 @@
 
 A hands-on practice project with **scikit-learn** covering missing-value imputation for high-dimensional data, decision-tree tuning and interpretation, and a comparison of tree ensembles (bagging, pasting, random forest and AdaBoost).
 
+## Architecture
+
+![Imputation, Decision Trees and Ensemble Learning architecture](docs/architecture.png)
+
+Three scikit-learn experiments in one notebook, each ending in a test-set accuracy comparison.
+
 ## What's covered
 
 | # | Topic | Dataset | Key idea |
